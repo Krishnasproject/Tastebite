@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TasteBite — Fresh & Fast</title>
+  <meta name="description" content="TasteBite - Fresh local food. Order on WhatsApp. Demo site by Krishna." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    .hero-bg {
+      background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      background-attachment: scroll;
+    }
+    .overlay {
+      background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.4));
+    }
+    .fade-up { transform: translateY(18px); opacity: 0; transition: all .6s ease-out; }
+    .fade-up.show { transform: translateY(0); opacity: 1; }
+    .card-float { transform: translateY(10px); transition: all .3s ease; }
+    .card-float:hover { transform: translateY(0); box-shadow: 0 12px 24px rgba(0,0,0,0.2); }
+    .back-to-top { position: fixed; bottom: 20px; right: 20px; display: none; background: #f59e0b; color: white; border: none; padding: 10px; border-radius: 50%; cursor: pointer; }
+    @media (min-width: 768px) {
+      .hero-bg { min-height: 74vh; display:flex; align-items:center; }
+    }
+  </style>
+</head>
+<body class="antialiased text-gray-800 bg-gray-50">
+
+  <header class="hero-bg overlay text-white">
+    <div class="w-full max-w-5xl mx-auto px-6 py-16 md:py-24">
+      <nav class="flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div>
+            <div class="text-lg font-bold">TasteBite</div> 
+            <div class="text-xs opacity-70">Delicious • Fresh • Local</div>
+          </div>
+        </div>
+        <div>
+          <a id="orderTop" href="https://wa.me/919876543210?text=Hi%20I'd%20like%20to%20order%20from%20TasteBite" class="inline-block bg-white text-yellow-600 px-4 py-2 rounded-lg font-semibold shadow-lg hover:bg-gray-100 transition duration-300">Order on WhatsApp</a>
+        </div>
+      </nav>
+
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div class="text-left">
+          <h1 class="text-4xl md:text-6xl font-extrabold leading-tight drop-shadow-lg fade-up show">TasteBite</h1> 
+          <p class="mt-4 text-xl md:text-2xl opacity-95 fade-up show" style="transition-delay: 0.2s;">Fresh local food made daily. Quick delivery and direct orders via WhatsApp — no commissions.</p>
+
+          <div class="mt-8 flex gap-4 fade-up show" style="transition-delay: 0.4s;">
+            <a id="orderBtn" href="https://wa.me/919876543210?text=Hi%20I'd%20like%20to%20order%20from%20TasteBite" class="bg-yellow-400 hover:bg-yellow-500 transition duration-300 inline-block px-6 py-3 rounded-xl font-bold text-gray-900 shadow-xl">Order on WhatsApp</a> 
+            <a href="#menu" class="bg-transparent border border-white px-6 py-3 rounded-xl font-semibold hover:bg-white hover:text-gray-900 transition duration-300">See Menu</a>
+          </div>
+
+          <div class="mt-6 flex gap-4 items-center text-sm opacity-100 fade-up show" style="transition-delay: 0.6s;">
+            <div class="bg-white/20 px-3 py-2 rounded">⭐ **4.6** • 1.2k reviews</div> 
+            <div class="bg-white/20 px-3 py-2 rounded">🚚 **Delivery** • Pickup</div>
+            <div class="bg-white/20 px-3 py-2 rounded">⏱️ **20-30 min**</div>
+          </div>
+        </div>
+
+        <div class="relative fade-up show" style="transition-delay: 0.8s;">
+          <div class="bg-white rounded-2xl p-6 shadow-xl card-float">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Featured Dish" class="w-full h-48 object-cover rounded-lg mb-4">
+            <h3 class="text-xl font-bold">Butter Chicken</h3>
+            <p class="text-gray-600">Creamy & Spicy</p>
+          </div>
+
+          
+        </div>
+      </div>
+    </div>
+  </header>
+
+---
+  
+  <section id="about" class="max-w-5xl mx-auto px-6 py-16 md:py-20"> 
+    <div class="grid md:grid-cols-2 gap-10 items-center"> 
+      <div class="fade-up" id="aboutText">
+        <h2 class="text-3xl font-bold">Locally made. Freshly served.</h2> 
+        <p class="mt-4 text-lg text-gray-700">At **TasteBite** we use handpicked spices and **local produce** to craft meals that feel like home. Our menu changes weekly with chef specials and seasonal dishes, ensuring you always get the freshest taste.</p>
+        </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="rounded-xl object-cover w-full h-48 shadow-lg" alt="Image of fresh produce">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="rounded-xl object-cover w-full h-48 shadow-lg" alt="Image of a chef preparing food">
+      </div>
+    </div>
+  </section>
+
+---
+
+  <section id="specials" class="bg-gray-100 py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-extrabold text-center">🔥 Today's Special</h2>
+      <p class="text-center text-gray-600 mt-3 text-lg">Limited time offer — order now!</p>
+
+      <div class="mt-12 bg-white rounded-2xl p-8 shadow-xl fade-up">
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <img src="spicy-chicken-curry-FT-RECIPE0321-58f84fdf7b484e7f86894203eb7834e7.jpg" class="rounded-xl w-full h-64 object-cover" alt="Today's Special">
+          </div>
+          <div>
+            <h3 class="text-3xl font-bold">Spicy Chicken Curry</h3>
+            <p class="text-gray-600 mt-2">Authentic flavors with fresh ingredients. Served with rice and naan.</p>
+            <p class="text-2xl font-bold text-yellow-600 mt-4">₹180 <span class="line-through text-gray-500">₹220</span></p>
+            <div class="mt-6 flex items-center gap-4">
+              <div class="text-sm bg-red-100 text-red-800 px-3 py-1 rounded-full">⏰ Ends in 2 hours</div>
+              <a href="https://wa.me/919876543210?text=Hi%20I'd%20like%20to%20order%20the%20Today's%20Special%20Spicy%20Chicken%20Curry" class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 px-6 py-3 rounded-xl font-bold shadow-xl">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="bg-gray-50 py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-extrabold text-center">What Our Customers Say</h2>
+      <p class="text-center text-gray-600 mt-3 text-lg">Real reviews from happy diners</p>
+
+      <div class="mt-12 grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow-lg fade-up">
+          <div class="flex items-center mb-4">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" class="w-12 h-12 rounded-full mr-4" alt="Customer 1">
+            <div>
+              <h4 class="font-bold">Rahul Sharma</h4>
+              <div class="text-yellow-400">★★★★★</div>
+            </div>
+          </div>
+          <p class="text-gray-600">"Amazing food! The butter chicken biryani is a must-try. Fast delivery and great service."</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-lg fade-up" style="transition-delay: 0.1s;">
+          <div class="flex items-center mb-4">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" class="w-12 h-12 rounded-full mr-4" alt="Customer 2">
+            <div>
+              <h4 class="font-bold">Priya Patel</h4>
+              <div class="text-yellow-400">★★★★★</div>
+            </div>
+          </div>
+          <p class="text-gray-600">"Fresh ingredients and authentic flavors. Love the WhatsApp ordering — so convenient!"</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-lg fade-up" style="transition-delay: 0.2s;">
+          <div class="flex items-center mb-4">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" class="w-12 h-12 rounded-full mr-4" alt="Customer 3">
+            <div>
+              <h4 class="font-bold">Amit Kumar</h4>
+              <div class="text-yellow-400">★★★★☆</div>
+            </div>
+          </div>
+          <p class="text-gray-600">"Great variety and reasonable prices. The pizza is delicious. Highly recommended!"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="bg-white py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-extrabold text-center">📍 Visit Us</h2>
+      <p class="text-center text-gray-600 mt-3 text-lg">Find us in the heart of the city</p>
+
+      <div class="mt-12 grid md:grid-cols-2 gap-8">
+        <div class="fade-up">
+          <h3 class="text-2xl font-bold mb-4">Contact Information</h3>
+          <div class="space-y-4">
+            <div class="flex items-center">
+              <span class="text-yellow-600 mr-3">📞</span>
+              <a href="tel:+919876543210" class="text-gray-700 hover:text-yellow-600">+91 98765 43210</a>
+            </div>
+            <div class="flex items-center">
+              <span class="text-yellow-600 mr-3">📧</span>
+              <a href="mailto:hello@tastebite.com" class="text-gray-700 hover:text-yellow-600">hello@tastebite.com</a>
+            </div>
+            <div class="flex items-start">
+              <span class="text-yellow-600 mr-3 mt-1">📍</span>
+              <p class="text-gray-700">123 Food Street, Downtown<br>City, State 12345</p>
+            </div>
+            <div class="flex items-center">
+              <span class="text-yellow-600 mr-3">🕒</span>
+              <p class="text-gray-700">Mon-Sun: 11AM - 10PM</p>
+            </div>
+          </div>
+
+          <div class="mt-6">
+            <h4 class="font-bold mb-3">Follow Us</h4>
+            <div class="flex gap-4">
+              <a href="https://wa.me/919876543210" class="text-green-600 hover:text-green-700 text-2xl">📱</a>
+              <a href="#" class="text-blue-600 hover:text-blue-700 text-2xl">📘</a>
+              <a href="#" class="text-pink-600 hover:text-pink-700 text-2xl">📷</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="fade-up" style="transition-delay: 0.1s;">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1422937950067!2d-73.98731968482413!3d40.75889497939315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes+Square!5e0!3m2!1sen!2sus!4v1562866168536!5m2!1sen!2sus" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-800 text-white py-12">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-xl font-bold mb-4">TasteBite</h3>
+          <p class="text-gray-400">Fresh local food made daily. Direct WhatsApp orders.</p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#menu" class="hover:text-white">Menu</a></li>
+            <li><a href="#specials" class="hover:text-white">Specials</a></li>
+            <li><a href="#contact" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Legal</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+            <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Order Now</h4>
+          <a href="https://wa.me/919876543210?text=Hi%20I'd%20like%20to%20order%20from%20TasteBite" class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 px-4 py-2 rounded-lg font-semibold inline-block">WhatsApp Order</a>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+        <p>&copy; 2023 TasteBite. All rights reserved. Demo by Krishna.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" onclick="scrollToTop()">↑</button>
+
+  <script>
+    // Scroll animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all fade-up elements
+    document.querySelectorAll('.fade-up').forEach(el => {
+      observer.observe(el);
+    });
+
+    // Back to top button
+    const backToTopBtn = document.querySelector('.back-to-top');
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopBtn.style.display = 'block';
+      } else {
+        backToTopBtn.style.display = 'none';
+      }
+    });
+
+    function scrollToTop() {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    }
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Add loading animation to order buttons
+    document.querySelectorAll('a[href*="wa.me"]').forEach(btn => {
+      btn.addEventListener('click', function() {
+        this.innerHTML = '📱 Opening WhatsApp...';
+        this.style.pointerEvents = 'none';
+        setTimeout(() => {
+          this.innerHTML = this.innerHTML.replace('📱 Opening WhatsApp...', 'Order');
+          this.style.pointerEvents = 'auto';
+        }, 2000);
+      });
+    });
+  </script>
+</body>
+</html>
